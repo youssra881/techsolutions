@@ -26,10 +26,12 @@ header { padding: 0 20px; }
 main {
   width: 82%;
   max-width: 950px;
-  margin: 30px auto;
+  margin: 10px auto 30px;
 }
 
 h1, h2, h3 { color: #0b2640; }
+
+h1 { margin: 10px 0 15px; }
 
 h2 {
   margin: 30px 0 15px;
@@ -92,7 +94,7 @@ h2 {
 .carte-connexion h2 { margin: 0 0 5px; }
 .carte-connexion p { margin: 8px 0; }
 
-/* « Créer un compte client » : même bleu et même taille que « Se connecter » */
+/* Boutons du cadre de connexion et de l espace : même bleu et même taille */
 .carte-connexion .bouton {
   display: block;
   width: 100%;

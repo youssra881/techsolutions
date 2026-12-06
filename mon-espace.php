@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">  
     <title>Mon espace</title>
-    <link rel="stylesheet" href="css/style.css"> 
+    <link rel="stylesheet" href="css/style.css?v=2"> 
   </head>
   <body>
     <header>
@@ -28,8 +28,6 @@
   <button type="submit" class="bouton">Se connecter</button>
         </form>
 
-        <p>Pas encore de compte ?</p>
-        <a class="bouton" href="#">Créer un compte client</a>
       </div>
     </main>
 

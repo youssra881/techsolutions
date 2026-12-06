@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">  
     <title>Mentions légales</title>
-    <link rel="stylesheet" href="css/style.css"> 
+    <link rel="stylesheet" href="css/style.css?v=2"> 
   </head>
   <body>
     <header>
@@ -17,21 +17,21 @@
       <section>
         <h2>Éditeur du site :</h2>
         <div class="carte">
-          <p>Ce site est édité par Yusra Murtazik.</p>
+          <p>Ce site est édité par Youssra Mourtazik.</p>
         </div>
       </section>
 
       <section>
         <h2>Hébergement :</h2>
         <div class="carte">
-          <p>Texte à remplir.</p>
+          <p>Ce site est un projet d'étude (BTS SIO). Il est hébergé en local, sur l'ordinateur de son éditrice, avec le logiciel XAMPP.</p>
         </div>
       </section>
 
       <section>
         <h2>Confidentialité :</h2>
         <div class="carte">
-          <p>Comment TechSolutions utilise vos données personnelles (RGPD).</p>
+          <p>TechSolutions respecte le RGPD : nous gardons seulement les données dont nous avons besoin, et nous ne les donnons à personne.</p>
         </div>
       </section>
 
@@ -40,7 +40,7 @@
         <div class="carte">
           <ul>
             <li>Formulaire de contact : nom, adresse e-mail et message.</li>
-            <li>Compte client : prénom, nom, entreprise, téléphone, adresse e-mail et mot de passe (le mot de passe est enregistré sous forme d’empreinte, jamais en clair).</li>
+            <li>Compte : identifiant, prénom, nom, service, rôle et mot de passe (le mot de passe est enregistré sous forme d’empreinte, jamais en clair).</li>
           </ul>
         </div>
       </section>
@@ -48,14 +48,14 @@
       <section>
         <h2>Pourquoi ? :</h2>
         <div class="carte">
-          <p>Ces données servent uniquement à répondre à vos demandes et à gérer votre compte. Vous donnez votre accord en cochant la case du formulaire ou en créant un compte.</p>
+          <p>Ces données servent uniquement à répondre à vos demandes et à gérer votre compte. Vous donnez votre accord en cochant la case du formulaire de contact.</p>
         </div>
       </section>
 
       <section>
         <h2>Vos droits :</h2>
         <div class="carte">
-          <p>Dans « Mon compte », un client peut modifier ses données (droit de rectification) et supprimer son compte (droit à l’effacement). Ses messages sont alors supprimés aussi.</p>
+          <p>Vous pouvez demander à voir, à corriger ou à supprimer vos données (droit d'accès, de rectification et d'effacement). Il suffit d'écrire à contact@techsolutions.fr.</p>
           <p>Le site n’utilise qu’un cookie technique : le numéro de session.</p>
         </div>
       </section>

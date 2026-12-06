@@ -25,6 +25,33 @@ CREATE DATABASE /*!32312 IF NOT EXISTS*/ `techsolutions` /*!40100 DEFAULT CHARAC
 USE `techsolutions`;
 
 --
+-- Table structure for table `contenu`
+--
+
+DROP TABLE IF EXISTS `contenu`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!40101 SET character_set_client = utf8mb4 */;
+CREATE TABLE `contenu` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `cle` varchar(50) NOT NULL,
+  `texte` text NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `cle` (`cle`)
+) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+--
+-- Dumping data for table `contenu`
+--
+
+LOCK TABLES `contenu` WRITE;
+/*!40000 ALTER TABLE `contenu` DISABLE KEYS */;
+INSERT INTO `contenu` VALUES
+(1,'accueil_entreprise','TechSolutions est une entreprise de service num?rique, qui accompagne les petites entreprises de la r?gion de Brive dans la gestion de leur informatique : installation, maintenance, sauvegarde et assistance.');
+/*!40000 ALTER TABLE `contenu` ENABLE KEYS */;
+UNLOCK TABLES;
+
+--
 -- Table structure for table `messages`
 --
 
@@ -97,4 +124,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-04 22:26:29
+-- Dump completed on 2026-12-06 19:47:52
