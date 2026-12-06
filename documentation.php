@@ -13,59 +13,45 @@
     </header>
 
     <main>
-      <h1>Documentation d'utilisation</h1>
+      <h1>Comment utiliser le site</h1>
 
       <section>
-        <h2>1. Ouvrir le site :</h2>
+        <h2>1. Naviguer :</h2>
         <div class="carte">
-          <ol>
-            <li>Ouvrir XAMPP Control Panel.</li>
-            <li>Cliquer sur Start à côté de Apache, puis de MySQL : les deux doivent passer au vert.</li>
-            <li>Ouvrir Firefox et taper : <strong>http://localhost/techsolutions/</strong></li>
-          </ol>
-          <p>La base de données se trouve dans le fichier <strong>sql/techsolutions.sql</strong> (à importer dans phpMyAdmin, dans une base nommée techsolutions).</p>
+          <p>Le menu en haut de chaque page permet d'aller sur : Accueil, Nos services, Actualités, Nous contacter, Mon espace et Mentions légales.</p>
         </div>
       </section>
 
       <section>
-        <h2>2. Naviguer :</h2>
+        <h2>2. Nous envoyer un message :</h2>
         <div class="carte">
-          <p>Le menu du haut permet d'aller sur : Accueil, Nos services, Actualités, Nous contacter, Mon espace et Mentions légales.</p>
+          <p>Page « Nous contacter » : écrire son nom, son adresse e-mail et son message, cocher la case d'accord, puis cliquer sur Envoyer.</p>
         </div>
       </section>
 
       <section>
-        <h2>3. Envoyer un message :</h2>
+        <h2>3. Se connecter :</h2>
         <div class="carte">
-          <p>Page « Nous contacter » : remplir le nom, l'adresse e-mail et le message, cocher la case d'accord, puis cliquer sur Envoyer. Le message est enregistré dans la base de données.</p>
+          <p>Page « Mon espace » : taper son identifiant et son mot de passe, puis cliquer sur Se connecter. On arrive sur son espace personnel. Le bouton Se déconnecter permet de quitter son espace.</p>
         </div>
       </section>
 
       <section>
-        <h2>4. Se connecter :</h2>
+        <h2>4. Modifier ses données :</h2>
         <div class="carte">
-          <p>Page « Mon espace » : taper son identifiant et son mot de passe, puis cliquer sur Se connecter. Une fois connecté, on arrive sur son espace personnel. Le bouton Se déconnecter termine la session.</p>
-          <p>Comptes de test : <strong>mdurand</strong> (administrateur) et <strong>jmoreau</strong> (salarié).</p>
+          <p>Une fois connecté, cliquer sur « Modifier mes données », corriger son prénom ou son nom, puis cliquer sur Enregistrer.</p>
         </div>
       </section>
 
       <section>
-        <h2>5. Modifier ses données (tous les comptes) :</h2>
+        <h2>5. Pour l'administrateur :</h2>
         <div class="carte">
-          <p>Dans son espace, cliquer sur « Modifier mes données », changer le prénom ou le nom, puis cliquer sur Enregistrer.</p>
-        </div>
-      </section>
-
-      <section>
-        <h2>6. Partie administrateur :</h2>
-        <div class="carte">
-          <p>Seul l'administrateur voit ces liens dans son espace :</p>
+          <p>Dans son espace, l'administrateur a trois liens en plus :</p>
           <ul>
-            <li><strong>Gérer les utilisateurs</strong> : la liste de tous les comptes.</li>
-            <li><strong>Voir les messages reçus</strong> : les messages envoyés par le formulaire de contact.</li>
-            <li><strong>Modifier le texte de l'accueil</strong> : changer le texte de la rubrique « L'entreprise » de la page d'accueil.</li>
+            <li><strong>Gérer les utilisateurs</strong> : voir la liste des comptes.</li>
+            <li><strong>Voir les messages reçus</strong> : lire les messages envoyés depuis « Nous contacter ».</li>
+            <li><strong>Modifier le texte de l'accueil</strong> : changer le texte de la rubrique « L'entreprise », puis cliquer sur Enregistrer.</li>
           </ul>
-          <p>Un salarié qui essaie d'ouvrir ces pages est renvoyé vers son espace.</p>
         </div>
       </section>
     </main>

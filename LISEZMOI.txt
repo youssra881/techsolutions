@@ -1,0 +1,9 @@
+TechSolutions - site vitrine (HTML, CSS, PHP, MySQL)
+
+Pour ouvrir le site (en local, avec XAMPP) :
+1. Copier le dossier du site dans htdocs, sous le nom "techsolutions".
+2. Dans XAMPP Control Panel, cliquer sur Start pour Apache et pour MySQL.
+3. Dans phpMyAdmin (http://localhost/phpmyadmin), importer le fichier sql/techsolutions.sql.
+4. Ouvrir http://localhost/techsolutions/
+
+La documentation pour les utilisateurs est dans le site : lien "Documentation" en bas de chaque page.

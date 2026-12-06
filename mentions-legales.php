@@ -24,7 +24,7 @@
       <section>
         <h2>Hébergement :</h2>
         <div class="carte">
-          <p>Ce site est un projet d'étude (BTS SIO). Il est hébergé en local, sur l'ordinateur de son éditrice, avec le logiciel XAMPP.</p>
+          <p>Ce site est hébergé sur le serveur de l'entreprise TechSolutions, 12 rue des Innovateurs, 19100 Brive-la-Gaillarde.</p>
         </div>
       </section>
 
