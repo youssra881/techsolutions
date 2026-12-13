@@ -1,0 +1,149 @@
+.menu { /* Menu : liens alignés en ligne */
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+}
+
+nav { /* Barre de menu bleue */
+  background-color: #123c63;
+  padding: 12px 20px;
+  margin-top: 20px;
+}
+
+.lien-menu { /* Liens du menu : blancs, en gras */
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* ===== Structure reprise du portfolio (à modifier à votre goût) ===== */
+.lien-menu.actif { text-decoration: underline; } /* Lien de la page en cours : souligné */
+
+header { padding: 0 20px; } /* Haut de page : marge sur les côtés */
+
+main { /* Zone de contenu centrée */
+  width: 82%;
+  max-width: 950px;
+  margin: 10px auto 30px;
+}
+
+h1, h2, h3 { color: #0b2640; } /* Titres en bleu foncé */
+
+h1 { margin: 10px 0 15px; } /* Titre principal : marges */
+
+h2 { /* Titres de section : trait en dessous */
+  margin: 30px 0 15px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #9db8d2;
+}
+
+.intro { font-size: 18px } /* Phrase d'introduction plus grande */
+.date { color: #556677; font-size: 14px; } /* Dates : gris, petit */
+
+.boutons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; } /* Boutons côte à côte */
+
+.bouton { /* Boutons : fond bleu, texte blanc, coins arrondis */
+  padding: 10px 18px;
+  border: 1px solid #123c63;
+  border-radius: 5px;
+  background: #123c63;
+  color: #ffffff;
+  text-decoration: none;
+}
+.bouton.secondaire { background: #ffffff; color: #123c63; } /* Bouton secondaire : fond blanc */
+
+.grille { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; } /* Cartes en 2 colonnes */
+
+.carte { /* Cartes : bloc blanc encadré */
+  padding: 20px;
+  border: 1px solid #cfdbe7;
+  border-radius: 8px;
+  background: #ffffff;
+}
+.carte h3 { margin-top: 0; } /* Pas de marge au-dessus du titre de carte */
+
+.formulaire-connexion label { /* Étiquettes des champs : en gras */
+  display: block;
+  margin: 8px 0 3px;
+  font-weight: bold;
+  color: #0b2640;
+}
+
+.formulaire-connexion input { /* Champs de saisie : pleine largeur */
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #9db8d2;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.formulaire-connexion button { /* Bouton du formulaire : pleine largeur */
+  margin-top: 12px;
+  width: 100%;
+  cursor: pointer;
+}
+
+/* Page Mon espace : bloc compact, tout visible sans défiler */
+.page-connexion { margin-top: 10px; } /* Page de connexion : peu de marge */
+.page-connexion h1 { margin: 10px 0 0; } /* Titre de la page de connexion */
+.page-connexion .intro { margin: 5px 0 10px; } /* Introduction de la page de connexion */
+
+.carte-connexion { max-width: 400px; margin: 0 auto; padding: 15px 20px; } /* Cadre de connexion étroit et centré */
+.carte-connexion h2 { margin: 0 0 5px; } /* Titre du cadre de connexion */
+.carte-connexion p { margin: 8px 0; } /* Paragraphes du cadre de connexion */
+
+/* Boutons du cadre de connexion et de l espace : même bleu et même taille */
+.carte-connexion .bouton { /* Boutons du cadre : même taille, pleine largeur */
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  font-size: 16px;
+  font-family: inherit;
+}
+
+body { /* Page en colonne, pied de page en bas */
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+}
+
+main { flex: 1; } /* Le contenu prend toute la place libre (pied de page en bas) */
+
+footer { /* Pied de page bleu, texte blanc centré */
+  margin-top: 20px;
+  padding: 14px 20px;
+  background-color: #123c63;
+  color: #ffffff;
+  font-weight: bold;
+  text-align: center;
+}
+
+footer p { margin: 0; } /* Texte du pied de page sans marge */
+
+footer a { /* Liens du pied de page : blancs */
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+@media (max-width: 750px) { /* Petits écrans (mobile) */
+  main { width: 90%; } /* Zone de contenu centrée */
+  .grille { grid-template-columns: 1fr; } /* Cartes en 2 colonnes */
+}
+table { width: 100%; border-collapse: collapse; } /* Tableau pleine largeur */
+th, td { border: 1px solid #cfdbe7; padding: 8px; text-align: left; } /* Cellules : bordure et marge */
+th { background-color: #123c63; color: #ffffff; } /* En-têtes de colonne : fond bleu */
+
+.bouton-supprimer { background: #b03a2e; border-color: #b03a2e; cursor: pointer; padding: 5px 12px; font-size: 15px; } /* Bouton Supprimer : rouge */
+
+.formulaire-connexion select { width: 100%; padding: 6px; border: 1px solid #9db8d2; border-radius: 5px; box-sizing: border-box; } /* Liste déroulante : même style que les champs */
+
+/* Tableau des utilisateurs : plus compact */
+table { font-size: 15px; } /* Tableau : texte plus petit */
+th, td { padding: 4px 8px; } /* Cellules plus compactes */
+td form { margin: 0; } /* Pas de marge autour du formulaire du tableau */
+.bouton-supprimer { padding: 3px 10px; font-size: 14px; } /* Bouton Supprimer plus petit (tableau compact) */
